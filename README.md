@@ -4,7 +4,7 @@
 🧰 Languages and Tools
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=aws,django,docker,figma,flask,git,java,jenkins,kubernetes,linux,mongodb,mysql,nodejs,postgres,postman,py,react,redis,selenium,spring,ts&perline=10" />
+<img src="https://skillicons.dev/icons?i=aws,django,docker,figma,flask,git,java,jenkins,kubernetes,linux,mongodb,mysql,nodejs,postgres,postman,py,react,redis,html,selenium,spring,ts&perline=10" />
 </p>
 
 🔥 Streak Stats
